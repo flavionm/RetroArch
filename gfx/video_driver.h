@@ -577,6 +577,7 @@ typedef struct video_frame_info
     * Owned by whichever thread presents: video_driver_frame() on the
     * direct path, the video thread under the threaded wrapper. */
    uint64_t swap_count;
+   int64_t shader_subframe_period_ns;
    /* Driver Pacing: the identity the runloop released this frame under,
     * 0 when the driver's release does not own the frame, and the
     * minimum present interval it wants kept after this frame's
